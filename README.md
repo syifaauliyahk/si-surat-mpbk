@@ -85,7 +85,3 @@ si-surat-mpbk/
 Sebagian kode dikembangkan dengan bantuan alat AI (Claude, Anthropic). Seluruh kode ditinjau,
 dijalankan, dan diuji oleh penulis.
 
-## Penulis
-**Syifa Auliyah Kusumawardani** (NIM 11230910000114)<br>
-Program Studi Teknik Informatika, Fakultas Sains dan Teknologi,<br>
-UIN Syarif Hidayatullah Jakarta.<br>
