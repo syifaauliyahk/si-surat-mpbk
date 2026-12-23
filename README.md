@@ -62,7 +62,7 @@ si-surat-mpbk/
     ├── beranda.php  ambil-surat.php  daftar-surat.php  edit-surat.php
     ├── surat-aksi.php  ekspor-surat.php
     ├── manajemen-user.php  user-form.php  profil.php
-    ├── config/        koneksi basis data (database.php, database.local.example.php)
+    ├── config/        koneksi basis data (database.php)
     ├── includes/      auth, fungsi umum, penomoran, filter, pengguna, header/footer
     ├── assets/        css, js, gambar
     └── setup/         buat_admin.php (dihapus setelah dipakai)
