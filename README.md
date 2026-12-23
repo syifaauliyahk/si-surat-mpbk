@@ -86,14 +86,6 @@ Sebagian kode dikembangkan dengan bantuan alat AI (Claude, Anthropic). Seluruh k
 dijalankan, dan diuji oleh penulis.
 
 ## Penulis
-
-**Syifa Auliyah Kusumawardani** (NIM 11230910000114)
-Program Studi Teknik Informatika, Fakultas Sains dan Teknologi,
-UIN Syarif Hidayatullah Jakarta.
-Dosen Pembimbing: Herlino Nanang, M.T., Ph.D.
-
-## Lisensi
-
-Hak cipta © 2026 Syifa Auliyah Kusumawardani. Dibuat untuk keperluan akademik (KKL).
-Silakan hubungi penulis sebelum menggunakan ulang atau mengembangkannya.
-Lambang Kementerian Dalam Negeri adalah milik Kementerian Dalam Negeri.
+**Syifa Auliyah Kusumawardani** (NIM 11230910000114)<br>
+Program Studi Teknik Informatika, Fakultas Sains dan Teknologi,<br>
+UIN Syarif Hidayatullah Jakarta.<br>
